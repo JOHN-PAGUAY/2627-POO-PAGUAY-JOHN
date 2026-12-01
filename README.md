@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # UNIVERSIDAD ESTATAL AMAZÓNICA
 
 **Taller práctico - Semana 2**  
