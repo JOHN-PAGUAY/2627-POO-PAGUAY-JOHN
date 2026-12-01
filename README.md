@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # UNIVERSIDAD ESTATAL AMAZÓNICA
 
 **Taller práctico - Semana 2**  
@@ -85,3 +86,6 @@ Al ejecutar el programa, se muestra la información de las dos motocicletas, inc
 Mediante el desarrollo de esta actividad se aplicaron los fundamentos de la Programación Orientada a Objetos en Python, comprendiendo cómo una clase permite representar elementos del mundo real y cómo los objetos pueden tener atributos y ejecutar diferentes métodos.
 
 Esta práctica permitió fortalecer los conocimientos sobre la organización del código y la reutilización de estructuras mediante clases y objetos.
+=======
+# 2627-POO-PAGUAY-JOHN
+>>>>>>> c8c93e7a13bf9f2968413599328b136f86d11846
