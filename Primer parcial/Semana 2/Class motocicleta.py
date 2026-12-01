@@ -1,6 +1,7 @@
 # Taller práctico - Semana 2
-# Asignatura: Programación Orientada a Objetos
-
+#Asignatura:Programación Orientada a Objetos (F)
+#Estudiante: Paguay Hidalgo John Henry
+#Docente:Ing. Edwin Gustavo Fernández Sánchez, Mg.
 class Motocicleta:
     
     def __init__(self, marca, modelo, velocidad=0):     
